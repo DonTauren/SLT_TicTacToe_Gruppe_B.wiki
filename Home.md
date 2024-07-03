@@ -20,6 +20,7 @@
 
 ### Testing:
 * jede Methode braucht 2 unit tests
+* tests müssen automatisch bei jedem feature branch push ausgeführt werden
   * Beispielhafter Sprachentest aus dem Unterricht: 
 `package org.example;
 
@@ -64,7 +65,8 @@ class GreetingTranslatorTest {
 }`
 
 ***
-### Testing:
+### Building:
+* Es muss eine ausführbare .jar Datei erstellt werden, wenn die feature branches pull merged werden
 
 
 
