@@ -21,7 +21,7 @@
 ### Testing:
 * jede Methode braucht 2 unit tests
 * tests müssen automatisch bei jedem feature branch push ausgeführt werden
-  * Beispielhafter Sprachentest aus dem Unterricht: 
+  * Beispielhafter Sprachentest aus dem Unterricht: [Code für Sprachentest](https://github.com/DonTauren/SLT_TicTacToe_Gruppe_B/wiki/Code-f%C3%BCr-Sprachentest)
 
 ***
 
